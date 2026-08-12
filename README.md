@@ -1,1 +1,1 @@
-#Конопка Like modx
+# Конопка Like modx
